@@ -180,21 +180,6 @@ Prefab や Hierarchy の状態が変化した際に再描画を要求するこ�
 
 実際の最適化を行う際は、UI の仕様や使用状況を考慮し、Unity Profiler や Frame Debugger などを利用して確認する必要があります。
 
-## 今後の改善予定
-
-- [ ] Texture Import Settings のチェック
-  - Read/Write Enabled
-  - Mip Maps
-  - Texture Size
-  - Compression Settings
-- [ ] Sprite Atlas の使用状況チェック
-- [ ] UI Material の使用状況チェック
-- [ ] チェックルールの有効・無効設定
-- [ ] チェック閾値のカスタマイズ
-- [ ] 複数 Prefab の一括スキャン
-- [ ] チェック結果の CSV 出力
-- [ ] Undo に対応した安全な設定修正機能
-
 ## ライセンス
 
 本プロジェクトは [MIT License](./LICENSE) のもとで公開されています。
