@@ -404,7 +404,7 @@ public sealed class UIPrefabPerformanceChecker : EditorWindow
             Add(go, Severity.Warning, "Text Best Fit", "動的テキストの場合、追加の文字サイズ計算コストが発生する可能性があります。");
         }
             
-        // SerializedObject avoids a hard compile-time dependency on TextMeshPro.
+        // TextMeshPro への直接依存を避けるため SerializedObject で取得
         foreach (var component in go.GetComponents<MonoBehaviour>())
         {
             if (component == null)
